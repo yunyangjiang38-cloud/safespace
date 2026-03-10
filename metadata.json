@@ -1,0 +1,5 @@
+{
+  "name": "SafeSpace - 校园欺凌干预平台",
+  "description": "一个为学生提供的匿名欺凌报告、心理支持和社区互助平台，致力于构建安全的校园环境。",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
